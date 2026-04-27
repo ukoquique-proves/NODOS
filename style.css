@@ -1,0 +1,101 @@
+:root {
+    --color-bg: #f4f1ea;
+    --color-text: #2c3e50;
+    --color-primary: #4a5d4a; /* Verde tecnorural */
+    --color-accent: #d35400; /* Naranja Sampa */
+    --font-main: 'Outfit', sans-serif;
+    --font-display: 'Playfair Display', serif;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+#app {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tecno-rural {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    margin-bottom: 0;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-top: 5px;
+}
+
+/* Botones Grandes para Nancy */
+.big-button {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 30px;
+    font-size: 1.5rem;
+    border-radius: 15px;
+    margin: 10px 0;
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.big-button:active {
+    transform: scale(0.95);
+}
+
+.big-button.alert {
+    background-color: var(--color-accent);
+}
+
+#bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}
+
+/* Estilos para login simple */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.login-container input {
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#bottom-nav.hidden {
+    display: none;
+}
